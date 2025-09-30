@@ -1,0 +1,11 @@
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\bin\Debug\Operazioni.exe.config
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\bin\Debug\Operazioni.exe
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\bin\Debug\Operazioni.pdb
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.csproj.AssemblyReference.cache
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.csproj.SuggestedBindingRedirects.cache
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.Form1.resources
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.Properties.Resources.resources
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.csproj.GenerateResource.cache
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.csproj.CoreCompileInputs.cache
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.exe
+C:\Users\sirtoli.20049\Desktop\Codici Informatica\Operazioni\Operazioni\obj\Debug\Operazioni.pdb
